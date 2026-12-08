@@ -41,7 +41,7 @@ def main():
     out = Path(__file__).with_name("setup_check.png")
     fig.savefig(out, dpi=120, bbox_inches="tight")
     print(f"  ✅ end-to-end (rotation math + plot) - wrote {out.name}")
-    print("\nAll good. Start with module-00-orientation/01-what-is-a-robot.md")
+    print("\nAll good. Start with https://robotics.biblio.guru/course/orientation/what-a-robot-is/")
 
 if __name__ == "__main__":
     main()

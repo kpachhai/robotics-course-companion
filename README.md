@@ -11,6 +11,7 @@ solutions, the module projects, and the figures.
 ## Layout
 
 ```
+module-00-orientation/ ... module-07-specialization/   one directory per module, each shaped like:
 module-01-foundations/
   README.md      what the module covers, linking to the published lessons
   code/          starters - the file a lesson asks you to open and complete
@@ -27,8 +28,9 @@ Every module directory matches a module of the course, so a lesson that says
 ## Running the code
 
 Module 1 needs numpy, scipy and matplotlib and nothing else. Later modules add
-their own dependencies, named in each module's README; none of Modules 0 to 3
-needs a robot, a GPU or a simulator.
+their own dependencies, named in each module's README: Module 2 installs the
+MuJoCo simulator with pip, and Module 3 adds torch. None of Modules 0 to 3
+needs a robot, and every Module 3 exercise has a laptop path that needs no GPU.
 
 ```sh
 python -m venv .venv && source .venv/bin/activate
